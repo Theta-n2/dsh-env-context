@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 36 36" width="36" height="36" fill="none" role="img" aria-label="Environment card">
+  <rect x="5" y="8" width="26" height="20" rx="4" stroke="#5B8DEF" stroke-width="2.4"/>
+  <path d="M10.5 15.5L14 18.2L10.5 21" stroke="#2CC7A3" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <path d="M17 21H23.5" stroke="#2CC7A3" stroke-width="2.4" stroke-linecap="round"/>
+  <path d="M9 11.5H15" stroke="#8FB7FF" stroke-width="2.4" stroke-linecap="round"/>
+</svg>

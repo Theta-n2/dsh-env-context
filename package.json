@@ -1,0 +1,35 @@
+{
+  "name": "dsh-env-context",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Startup-refreshed, task-filtered environment context for DeepSeek Harness",
+  "dsh": {
+    "bundle": {
+      "patch": "cordis.patch.yml"
+    }
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./icon": "./icon.svg",
+    "./locale/*.json": "./locale/*.json",
+    "./package.json": "./package.json"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "refresh": "node bin/env-context.mjs refresh",
+    "show": "node bin/env-context.mjs show"
+  },
+  "engines": {
+    "dsh": "^0.3.0-rc.4"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "locale",
+    "icon.svg",
+    "cordis.patch.yml",
+    "README.md",
+    "README.zh.md"
+  ]
+}

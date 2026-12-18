@@ -1,0 +1,8 @@
+- insert:
+    - id: env-context
+      name: dsh-env-context
+      config:
+        refreshOnStart: true
+        maxCardTokens: 450
+        maxLanguageBuckets: 2
+        maxNotesChars: 300

@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Environment card",
+    "description": "Refreshes local system facts at startup and injects a concise, task-specific environment reminder into each new task.",
+    "detail": "README.md"
+  }
+}
